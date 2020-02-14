@@ -1,8 +1,8 @@
 ## Introduction
 
-First, let's define some terms. The "HtPlatform server", is the program (or its host computer) that manages the tasks (it's the same program as HyperTrainer). An "HtPlatform worker", is the program (or its host computer) that listens to queue, and runs the tasks, using its own hardware.
+First, let's define some terms. The "HtPlatform server", is the program that manages the tasks (it's the same program as HyperTrainer). An "HtPlatform worker", is the program that listens to queue, and runs the tasks. The "HtPlatform server computer" is simply the computer on which HyperTrainer is running.
 
-HtPlatform allows to submit jobs to remote computers. Computers are connected using SSH tunneling. HtPlaform workers will listen to the queue (or multiple queues) and execute jobs. To coordinate these workers, [Redis](https://redis.io/) is used. We need to start a Redis server, and expose its port to the workers, using SSH port forwarding. The redis server can be started on any computer, as long as the server and all workers can communicate with it. Typically, the Redis server will be started on the same computer as HtPlatform server.
+HtPlatform allows to submit jobs to remote computers. Computers are connected using SSH tunneling. HtPlaform workers will listen to the queue (or multiple queues) and execute jobs. To coordinate these workers, [Redis](https://redis.io/) is used. We need to start a Redis server, and expose its port to the worker computers, using SSH port forwarding. The redis server can be started on any computer, as long as the server and all workers can communicate with it. Typically, the Redis server will be started on the same computer as the HtPlatform server.
 
 ## Setting up
 
@@ -22,7 +22,7 @@ HtPlatform allows to submit jobs to remote computers. Computers are connected us
    python worker.py
    ```
 3. Test the main queue (`jobs`)  
-   On the server, run:
+   On the server computer, run:
    ```
    # cd into HyperTrainer source directory
    python hypertrainer/htplatform.py test
@@ -30,7 +30,7 @@ HtPlatform allows to submit jobs to remote computers. Computers are connected us
    On one of the workers, you should see a job getting processed, and a message should be printed (default: `ping!`).
 4. Test a specific queue (worker specific queue)  
    By default, each worker listens to a queue named after it's own hostname.  
-   On the server, run:
+   On the server computer, run:
    ```
    # cd into HyperTrainer source directory
    python hypertrainer/htplatform.py test --queue QUEUE_NAME
