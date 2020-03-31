@@ -1,0 +1,1 @@
+HyperTrainer has a main configuration file, found by default in `~/hypertrainer/config.yaml`. This `config.yaml` should not be mistaken with the `config.yaml` that we use to configure tasks that are managed by HyperTrainer.
