@@ -7,12 +7,13 @@ HtPlatform allows to submit jobs to remote computers. Computers are connected us
 ## Setting up
 
 0. Gather the list of hostnames of the workers  
-   Specify the list of hostnames in the HyperTrainer configuration. You can get a computer's hostname by running `hostname` in the terminal.
+   Specify the list of hostnames in the [[HyperTrainer Configuration]]. You can get a computer's hostname by running `hostname` in the terminal.
 1. Start the Redis server  
    On the HtPlatform server computer, run:  
    ```
    redis-server --port 6380
    ```
+   The port should match what is found in the [[HyperTrainer Configuration]] on all involved computers.
 2. Start a worker  
    Establish an SSH tunnel with the worker computer:
    ```
