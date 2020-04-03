@@ -11,11 +11,11 @@ git submodule update --init --recursive
 
 You will also need to clone the repo on the workers of your "cluster of workstations" (see [[HtPlatform Guide]]).
 
-## Install the HyperTrainer Python package
+## Install HyperTrainer's requirements
 
-**First, make sure that you activate a Python 3 virtualenv (or conda env) before using HyperTrainer.**
+**Make sure that you activate a Python 3 virtualenv (or conda env) before using HyperTrainer.**
 
-TODO
+From the repo directory, run `pip install -r requirements.txt`.
 
 ## Installing Redis
 
