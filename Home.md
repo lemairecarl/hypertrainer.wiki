@@ -7,6 +7,7 @@ Welcome to the hypertrainer wiki!
 * [[Using the HyperTrainer CLI]]
 * [[Virtualenv and conda configuration]]
 * [[Task config]]
+* [[Performing an hyperparameter search]]
 * [[HyperTrainer Configuration]]
 
 ## Platform Guides
