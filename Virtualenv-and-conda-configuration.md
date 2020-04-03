@@ -4,13 +4,22 @@ If you want to use **virtualenv**, your config will look like this:
 ```yaml
 ht:  # HtPlatform
   conda: false
-  path: /home/USERNAME/venv
+  path: ~/venv
 ```
 
-For **Anaconda/Conda**:
+For **Anaconda/Conda**, you can either select an environment by **name**:
+
 ```yaml
 ht:
   conda: true
-  conda_bin: /home/USERNAME/miniconda3/bin/conda
-  path: /home/USERNAME/cenv
+  conda_bin: ~/miniconda3/bin/conda
+  name: my_env_name
+```
+
+...or by **path**:
+```yaml
+ht:
+  conda: true
+  conda_bin: ~/miniconda3/bin/conda
+  path: ~/cenv
 ```
