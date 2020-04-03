@@ -1,3 +1,5 @@
+Here are the instructions for running HyperTrainer's unit tests.
+
 ## In a terminal
 
 Make sure the right virtualenv (or conda env) is activated, then run `pytest` in the HyperTrainer repo root.
