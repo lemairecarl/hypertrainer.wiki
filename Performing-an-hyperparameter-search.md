@@ -29,6 +29,6 @@ Notes:
 * `n_trials`: the number of random trials to generate.
 * `type`: the method for generating a parameter value (only `random_uniform` is supported yet)
 * `params`: the list of parameters in the task config that will be replaced by generated values.
-* `param`: the path to the parameter. If the parameter is not a the root of the [[Task config]], write its path with `.` as the separator.
+* `param`: the path to the parameter. If the parameter is not a the root of the [[Task config]], write its path with `.` as separator(s).
 * `lo`, `hi`: defines the range in which the parameter value will be sampled. By default, this defines a uniform distribution.
 * `exponent_base` (optional): if set, the value `x` sampled uniformly in [`lo`, `hi`] will be exponentiated as such: `exponent_base ** x` .
