@@ -6,7 +6,7 @@ Welcome to the hypertrainer wiki!
 * [[Using the HyperTrainer GUI]]
 * [[Using the HyperTrainer CLI]]
 * [[Virtualenv and conda configuration]]
-* [[Task config (YAML config)]]
+* [[Task config]]
 * [[How to submit a task]]
 * [[HyperTrainer Configuration]]
 
