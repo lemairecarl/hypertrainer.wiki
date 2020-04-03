@@ -15,7 +15,10 @@ You will also need to clone the repo on the workers of your "cluster of workstat
 
 **Make sure that you activate a Python 3 virtualenv (or conda env) before using HyperTrainer.**
 
-From the repo directory, run `pip install -r requirements.txt`.
+From the repo directory, run:
+```
+pip install -e .
+```
 
 ## Installing Redis
 
