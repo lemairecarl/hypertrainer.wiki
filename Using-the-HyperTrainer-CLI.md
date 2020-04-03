@@ -1,6 +1,6 @@
 The HyperTrainer CLI (Command Line Interface) is an alternative to the GUI for interacting with HyperTrainer. It allows a more direct access to functionality implemented in `ExperimentManager`; functions are implemented there first, and then they are accommodated in the GUI.
 
-**To start the CLI**, run `cli.py` (in the `hypertrainer` folder).
+**To start the CLI**, run `python cli.py` (from the root of the repo).
 
 ## About the CLI
 
