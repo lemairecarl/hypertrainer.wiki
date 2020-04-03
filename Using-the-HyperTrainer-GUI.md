@@ -9,6 +9,8 @@ permission). Then, browse to http://localhost:5000.
 
 Click on `New`. Add the absolute path to the task config you want to use (see [[Task config]]). You can select the platform: [[LocalPlatform]] or [[HtPlatform]]. You can also optionally associate the task to a project tag. After having clicked "Submit", you should see the task appear in the table.
 
+Note that you can try submitting a task, using the samples provided in `hypertrainer/sample`.
+
 To execute your script in a virtualenv (or conda env), you will need to set up the [[Virtualenv and conda configuration]].
 
 ## Monitoring a task
