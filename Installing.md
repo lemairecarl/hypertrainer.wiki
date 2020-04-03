@@ -9,6 +9,8 @@ you will need to run this command inside the repo directory:
 git submodule update --init --recursive
 ```
 
+You will also need to clone the repo on the workers of your "cluster of workstations" (see [[HtPlatform Guide]]).
+
 ## Installing Redis
 
 In order to use HtPlatform, which allows to run jobs on a "cluster of workstations", you need to install [Redis](https://redis.io).
