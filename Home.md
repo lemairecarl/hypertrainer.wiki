@@ -22,3 +22,4 @@ Welcome to the HyperTrainer wiki!
 * [[Performing an hyperparameter search]]
 * [[HyperTrainer Configuration]]
 * [[Log Formats]]
+* [[Running tests]]
