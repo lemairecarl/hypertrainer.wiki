@@ -19,9 +19,9 @@ From inside the root of the HyperTrainer repo:
    ```
 3. **Test the main queue** (`jobs`)  
    ```
-   python hypertrainer/htplatform.py test
+   python check_rq.py
    ```
-   You should see a job getting processed, and a message should be printed (default: `ping!`).
+   You should see a job getting processed by the worker, and a message should be printed (default: `ping!`).
 
 ## Setting up workers on a network
 
@@ -51,7 +51,7 @@ From inside the root of the HyperTrainer repo:
    On the server computer, run:
    ```
    # cd into HyperTrainer source directory
-   python hypertrainer/htplatform.py test
+   python check_rq.py
    ```
    On one of the workers, you should see a job getting processed, and a message should be printed (default: `ping!`).
 4. **Test a specific queue** (worker specific queue)  
@@ -59,6 +59,6 @@ From inside the root of the HyperTrainer repo:
    On the server computer, run:
    ```
    # cd into HyperTrainer source directory
-   python hypertrainer/htplatform.py test --queue QUEUE_NAME
+   python check_rq.py --queue QUEUE_NAME
    ```
    On the appropriate worker (or any that listen to this queue), you should see a job getting processed, and a message should be printed (default: `ping!`).
