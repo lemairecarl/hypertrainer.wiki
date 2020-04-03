@@ -26,3 +26,30 @@ create('ht', 'hypertrainer/sample/plot_test.yaml')
 * The second parameter (a string) is the path to the [[Task config]]. Note that you can use `cd` and `ls` in the CLI to navigate to find your task config files.
 
 Note that you can try submitting a task, using the samples provided in `hypertrainer/sample`.
+
+## Monitoring tasks
+
+To show the list of tasks, use the shortcut: `show()`. You will see an output similar to this:
+
+```
+  ID  UUID                                  Hostname    Platf    Name         Stat
+----  ------------------------------------  ----------  -------  -----------  ------
+  32  f6024986-4d45-4fc7-a090-aed5c47a1dc7  localhost   ht       epochs_test  Canc
+  34  b7d23164-cda2-4a68-902f-ef02f30ace9b              local    plot_test    Runn
+```
+
+The column `ID` corresponds to the `task_id`. This is what should be used with the CLI shortcut functions.
+
+## Archiving and Deleting tasks
+
+Archiving a task just "hides it". To archive a task, use `archive(task_id_or_ids)`. To show archived tasks, use:
+
+```python
+show(archived=True)
+```
+
+To delete a task and its output directory (along with all the files inside), use `delete(task_id_or_ids)`. **Only archived tasks can be deleted.** This is to prevent accidents, since there is no confirmation on delete, and **deletion cannot be undone**.
+
+## Performing an hyperparameter search
+
+See [[Performing an hyperparameter search]].
