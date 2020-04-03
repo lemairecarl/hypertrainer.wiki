@@ -32,13 +32,15 @@ Note that you can try submitting a task, using the samples provided in `hypertra
 To show the list of tasks, use the shortcut: `show()`. You will see an output similar to this:
 
 ```
-  ID  UUID                                  Platf    Hostname    Name         Stat
-----  ------------------------------------  -------  ----------  -----------  ------
-  32  f6024986-4d45-4fc7-a090-aed5c47a1dc7  ht       localhost   epochs_test  Canc
-  34  b7d23164-cda2-4a68-902f-ef02f30ace9b  local                plot_test    Runn
+  ID  UUID      Platf    Hostname    Name         Stat
+----  --------  -------  ----------  -----------  ------
+  32  f6024986  ht       localhost   epochs_test  Canc
+  34  b7d23164  local                plot_test    Runn
 ```
 
-The column `ID` corresponds to the `task_id`. This is what should be used with the CLI shortcut functions.
+Notes:
+* The column `ID` corresponds to the `task_id`. This is what should be used with the CLI shortcut functions.
+* The column `UUID` shows only the first part of the task's UUID. The UUID is used to create the `output_path` of a task (i.e. the `output_path` is the concatenation of the `output_root` and the UUID). To get the full UUID, evaluate `get(task_id).uuid`.
 
 ## Archiving and Deleting tasks
 
