@@ -1,4 +1,4 @@
-Welcome to the hypertrainer wiki!
+Welcome to the HyperTrainer wiki!
 
 ## Getting started
 
@@ -7,8 +7,6 @@ Welcome to the hypertrainer wiki!
 * [[Using the HyperTrainer CLI]]
 * [[Virtualenv and conda configuration]]
 * [[Task config]]
-* [[Performing an hyperparameter search]]
-* [[HyperTrainer Configuration]]
 
 ## Platform Guides
 
@@ -18,3 +16,9 @@ Welcome to the hypertrainer wiki!
   LocalPlatform allows to submit on the computer where the HyperTrainer client is running. (NOTE: To access all features, such as queuing and GPU scheduling, use HtPlatform with a local worker instead of LocalPlatform).
 * [[SlurmPlatform Guide]]
   SlurmPlatform allows to submit jobs to a cluster managed by SLURM.
+
+## Advanced topics
+
+* [[Performing an hyperparameter search]]
+* [[HyperTrainer Configuration]]
+* [[Log Formats]]
