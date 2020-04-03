@@ -9,6 +9,8 @@ permission). Then, browse to http://localhost:5000.
 
 Click on `New`. Add the absolute path to the task config you want to use (see [[Task config]]). You can select the platform: [[LocalPlatform]] or [[HtPlatform]]. You can also optionally associate the task to a project tag. After having clicked "Submit", you should see the task appear in the table.
 
+Note that the task's UUID is used to create the `output_path` of a task (i.e. the `output_path` is the concatenation of the `output_root` and the UUID). The `output_path` is automatically added to the task config that will be fed to the python script.
+
 Note that you can try submitting a task, using the samples provided in `hypertrainer/sample`.
 
 To execute your script in a virtualenv (or conda env), you will need to set up the [[Virtualenv and conda configuration]].
