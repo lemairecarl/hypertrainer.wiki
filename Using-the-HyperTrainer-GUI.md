@@ -15,7 +15,7 @@ To execute your script in a virtualenv (or conda env), you will need to set up t
 
 ## Monitoring a task
 
-When you refresh the dashboard, a number of columns will update to inform you
+When you refresh the dashboard (prefer using the `Refresh` button), a number of columns will update to inform you
 of the status and progress of your tasks. To see the stdout and stderr, click
 on a task. The monitoring panel will appear; it contains one tab for each
 `.log` or `.txt` file in the output path of the script.
@@ -24,17 +24,10 @@ See [[Log Formats]] to know how to give HyperTrainer the info it needs.
 
 ## Visualizing a task
 
-Submit the script `dummy.py` with the config `plot_test.yaml`. Then, select the
-task and click on "Monitor". A dummy loss curve will appear in an interactive
-plot.
+If your training script logs its metrics in the compatible format (see [[Log Formats]]), HyperTrainer will add a `Visualize` tab alongside the `out` and `err` tabs. In this tab, plots of the metrics appear.
 
-_See section "Log Formats" to know how to communicate your metrics to
-HyperTrainer._
+You can try this by submitting `hypertrainer/sample/plot_test.yaml`.
 
 ## Performing an hyperparameter search
 
-Submit the script `dummy.py` with the config `hp_test.yaml`. You should see
-three tasks appear in the table. These tasks are all the same, except that they
-have a different value in their config YAML for `training.learning_rate`. The
-configuration of the hyperparameter search is inside `hp_test.yaml` -- have a
-look at it.
+See [[Performing an hyperparameter search]].
