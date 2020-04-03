@@ -6,15 +6,15 @@ HtPlatform allows to submit jobs to remote computers. Computers are connected us
 
 ## Setting up
 
-0. Gather the list of hostnames of the workers  
-   Specify the list of hostnames in the [[HyperTrainer Configuration]]. You can get a computer's hostname by running `hostname` in the terminal.
-1. Start the Redis server  
+0. **Prepare your workers**  
+   Install HyperTrainer on each worker, and gather the list of hostnames of those workers. Specify the list of hostnames in the [[HyperTrainer Configuration]]. You can get a computer's hostname by running `hostname` in the terminal.
+1. **Start the Redis server**  
    On the HtPlatform server computer, run:  
    ```
    redis-server --port 6380
    ```
    The port should match what is found in the [[HyperTrainer Configuration]] on all involved computers.
-2. Start a worker  
+2. **Start a worker**  
    Establish an SSH tunnel with the worker computer:
    ```
    ssh -R 6380:localhost:6380 WORKER_ADDRESS
@@ -24,14 +24,14 @@ HtPlatform allows to submit jobs to remote computers. Computers are connected us
    # cd into HyperTrainer source directory
    python worker.py
    ```
-3. Test the main queue (`jobs`)  
+3. **Test the main queue** (`jobs`)  
    On the server computer, run:
    ```
    # cd into HyperTrainer source directory
    python hypertrainer/htplatform.py test
    ```
    On one of the workers, you should see a job getting processed, and a message should be printed (default: `ping!`).
-4. Test a specific queue (worker specific queue)  
+4. **Test a specific queue** (worker specific queue)  
    By default, each worker listens to a queue named after it's own hostname.  
    On the server computer, run:
    ```
