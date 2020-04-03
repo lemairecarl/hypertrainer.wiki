@@ -9,16 +9,19 @@ HtPlatform allows to submit jobs to remote computers. Computers are connected us
 0. **Prepare your workers**  
    Install HyperTrainer on each worker ([[Installing]]), and gather the list of hostnames of those workers. Specify the list of hostnames in the [[HyperTrainer Configuration]]. You can get a computer's hostname by running `hostname` in the terminal.
 1. **Start the Redis server**  
-   On the HtPlatform server computer, run:  
+   On the HtPlatform server computer, from the HyperTrainer repo, run:  
    ```
-   redis-server --port 6380
+   python start_redis.py
    ```
-   The port should match what is found in the [[HyperTrainer Configuration]] on all involved computers.
+   This script is a wrapper around `redis-server`, that configures Redis according to the [[HyperTrainer configuration]].
 2. **Start a worker**  
-   Establish an SSH tunnel with the worker computer:
+   First, on the server computer, establish an SSH tunnel with the worker computer:
    ```
    ssh -R 6380:localhost:6380 WORKER_ADDRESS
    ```
+   6380 is the default Redis port. If you changed this value in [[HyperTrainer configuration]], use this new
+   value here. This step allows the worker to communicate with the Redis server. 
+
    On the worker computer, run:
    ```
    # cd into HyperTrainer source directory
