@@ -21,24 +21,4 @@ optimizer: adam
 learning_rate: 3e-4
 ```
 
-You will need to do some configuration to indicate to HyperTrainer which virtualenv you want to use (by default, "raw" `python` is used). Add a `env.yaml` file next to your task config file. If you want to use `virtualenv`, it will resemble this:
-```yaml
-local:  # LocalPlatform
-  conda: false
-  path: /home/USERNAME/venv
-ht:  # HtPlatform
-  conda: false
-  path: /home/USERNAME/venv
-```
-
-For Anaconda/Conda:
-```yaml
-local:
-  conda: true
-  conda_bin: /home/USERNAME/miniconda3/bin/conda
-  path: /home/USERNAME/cenv
-ht:
-  conda: true
-  conda_bin: /home/USERNAME/miniconda3/bin/conda
-  path: /home/USERNAME/cenv
-```
+To learn how to configure a virtualenv/conda environment, head over to [[Virtualenv and conda configuration]].
