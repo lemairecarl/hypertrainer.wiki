@@ -22,3 +22,7 @@ learning_rate: 3e-4
 ```
 
 To learn how to configure a virtualenv/conda environment, head over to [[Virtualenv and conda configuration]].
+
+## Hyperparameter search
+
+Hyperparameter search configuration is included in the task config file, under the section `hpsearch`. This functionality is explained in [[Performing an hyperparameter search]].
