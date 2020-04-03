@@ -8,7 +8,7 @@ foo:
   learning_rate: 1e-3
   weight_decay: 1e-5
 
-hpsearch:  # Used by HyperTrainer
+hpsearch:
   n_trials: 3
   type: random_uniform
   params:
