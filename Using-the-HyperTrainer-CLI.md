@@ -22,5 +22,5 @@ Use the `create` shortcut:
 create('ht', 'my_task_config.yaml')
 ```
 
-* The first parameter is a string for selecting the ComputePlatform; either `ht` ([[HtPlatform Guide]]), `local` ([[LocalPlatform Guide]]) or `slurm` ([[SlurmPlatform Guide]]).
+* The first parameter is a string for selecting the ComputePlatform; either `ht` ([[HtPlatform Guide]]) or `local` ([[LocalPlatform Guide]]).
 * The second parameter (a string) is the path to the [[Task config]]. Note that you can use `cd` and `ls` in the CLI to navigate to find your task config files.
