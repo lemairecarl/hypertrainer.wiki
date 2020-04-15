@@ -20,12 +20,11 @@ From the repo directory, run:
 pip install -e .
 ```
 
-## Installing Redis
+## Installing Redis  
+> **Note:** You should **not** install Redis on workstations that will only be workers. Head over to [[HtPlatform Guide]] for more details, and to test your "cluster of workstations".
 
 In order to use HtPlatform, which allows to run jobs on a "cluster of workstations", you need to install [Redis](https://redis.io).
 
 [Install Redis, as instructed in its docs](https://redis.io/topics/quickstart).
 
 Then, run `redis-server` and look for any errors in the output.
-
-You should not install Redis on workstations that will only be workers. Head over to [[HtPlatform Guide]] for more details, and to test your "cluster of workstations".
