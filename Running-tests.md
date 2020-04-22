@@ -1,10 +1,17 @@
 Here are the instructions for running HyperTrainer's unit tests.
 
-## In a terminal
+## Prepare for HtPlatform testing
+
+The following steps are required for the HtPlatform unit tests to pass.
+
+1. Start Redis: `python start_redis.py`
+2. Start a local worker: `python worker.py --hostname localhost`
+
+## Launching in a terminal
 
 Make sure the right virtualenv (or conda env) is activated, then run `pytest` in the HyperTrainer repo root.
 
-## In PyCharm
+## Launching in PyCharm
 
 Running tests in PyCharm enables easier navigation of test results.
 
