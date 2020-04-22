@@ -32,3 +32,5 @@ In order to use HtPlatform, which allows to run jobs on a "cluster of workstatio
 [Install Redis, as instructed in its docs](https://redis.io/topics/quickstart).
 
 Then, run `redis-server` and look for any errors in the output.
+
+Note: You might end up with a Redis service that starts on boot. You can disable this with `sudo systemctl disable redis-server` (if `systemctl` works on your system).
