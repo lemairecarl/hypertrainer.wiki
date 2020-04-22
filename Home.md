@@ -23,3 +23,7 @@ Welcome to the HyperTrainer wiki!
 * [[HyperTrainer Configuration]]
 * [[Log Formats]]
 * [[Running tests]]
+
+## Troubleshooting
+
+* [[Troubleshooting]]
