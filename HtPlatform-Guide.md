@@ -26,7 +26,8 @@ From inside the root of the HyperTrainer repo:
 ## Setting up workers on a network
 
 0. **Prepare your workers**  
-   Install HyperTrainer on each worker ([[Installing]]), and gather the list of hostnames of those workers. Specify the list of hostnames in the [[HyperTrainer Configuration]]. You can get a computer's hostname by running `hostname` in the terminal.
+   Install HyperTrainer on each worker ([[Installing]]), and gather the list of hostnames of those workers. Specify the list of hostnames in the [[HyperTrainer Configuration]]. You can get a computer's hostname by running `hostname` in the terminal.  
+At this point, _you must be able to connect to each worker_ using `ssh WORKER_ADDRESS`. If you can't, please make sure that the worker's ssh server is running and configured properly.
 1. **Start the Redis server**  
    On the HtPlatform server computer, run:  
    ```
