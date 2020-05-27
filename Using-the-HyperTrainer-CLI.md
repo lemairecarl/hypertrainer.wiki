@@ -44,7 +44,7 @@ Notes:
 
 ## Archiving and Deleting tasks
 
-Archiving a task just "hides it". To archive a task, use `archive(task_id_or_ids)`. To show archived tasks, use:
+Archiving a task just "hides it". To archive a task, use `archive(task_id_or_ids)`. If you want to bring back an archived task to the main list, use `unarchive(task_id_or_ids)`. To show archived tasks, use:
 
 ```python
 show(archived=True)
