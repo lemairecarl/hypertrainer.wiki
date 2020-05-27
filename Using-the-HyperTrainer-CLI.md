@@ -22,10 +22,10 @@ Use the `create` shortcut:
 create('ht', 'hypertrainer/sample/plot_test.yaml')
 ```
 
+Please note:
 * The first parameter is a string for selecting the ComputePlatform; either `ht` ([[HtPlatform Guide]]) or `local` ([[LocalPlatform Guide]]).
 * The second parameter (a string) is the path to the [[Task config]]. Note that you can use `cd` and `ls` in the CLI to navigate to find your task config files.
-
-Note that you can try submitting a task, using the samples provided in `hypertrainer/sample`.
+* You can try submitting a task, using the samples provided in the `sample` directory.
 
 ## Monitoring tasks
 
