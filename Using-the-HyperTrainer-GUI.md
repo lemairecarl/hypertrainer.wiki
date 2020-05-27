@@ -11,7 +11,7 @@ Click on `New`. Add the absolute path to the task config you want to use (see [[
 
 Please note:
 * The task's UUID is used to create the `output_path` of a task (i.e. the `output_path` is the concatenation of the `output_root` and the UUID). The `output_path` is automatically added to the task config that will be fed to the python script.
-* The only the first part of the UUID is shown in the table.
+* The only the first part of the UUID is shown in the table. To get the full UUID of a task, see [[Using-the-HyperTrainer-CLI#monitoring-tasks]].
 * You can try submitting a task, using the samples provided in the `sample` directory.
 * To execute your script in a virtualenv (or conda env), you will need to set up the [[Virtualenv and conda configuration]].
 
