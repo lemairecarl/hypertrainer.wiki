@@ -30,6 +30,10 @@ If your training script logs its metrics in the compatible format (see [[Log For
 
 You can try this by submitting `hypertrainer/sample/plot_test.yaml`.
 
+## Archiving and Deleting
+
+You can archive tasks by checking them and clicking on the "Archive" button. This will simply hide these tasks from the main list. To see the archived tasks, click on "Show archived tasks". Archived tasks can be unarchived or deleted. You must archive a task before you can delete it. Deletion cannot be undone.
+
 ## Performing an hyperparameter search
 
 See [[Performing an hyperparameter search]].
